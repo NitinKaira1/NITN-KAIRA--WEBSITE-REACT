@@ -38,3 +38,36 @@ npm run build
 ```
 
 ## Project Structure
+src/
+├── components/
+│   ├── Screen.jsx          # Main app shell — navbar, window manager, background
+│   ├── Window.jsx           # Reusable draggable/resizable window component
+│   ├── windowContent.jsx    # Content for each window (Home, Projects, Skills, etc.)
+│   ├── Terminal.jsx         # Interactive terminal with commands + theming
+│   ├── Cockpit.jsx          # Central audio ring, pixel face, music player
+│   ├── Assistant.jsx        # FRIDAY floating AI assistant
+│   ├── BootScreen.jsx       # Startup boot animation
+│   ├── GateTransition.jsx   # Sliding gate transition for the mini-game
+│   ├── ReactionGame.jsx     # Hidden reaction-test mini-game
+│   ├── RotateOverlay.jsx    # Portrait-mode rotate prompt
+│   └── screen.css           # All styling
+public/
+└── audio/                   # Music tracks for the audio player
+
+## Terminal Commands
+
+Type `help` inside the Terminal window to see the full list. Highlights:
+- `whoami`, `about`, `skills`, `projects`, `contact`, `resume`, `education`, `status`
+- `theme <name>` — switch color themes (default, green, red, amber, blue, pink, mono)
+- A few easter eggs worth finding on your own 👀
+
+## Contact
+
+- 📧 kairaoketime@gmail.com
+- 💬 [WhatsApp](https://wa.me/919315971704)
+- 🔗 [LinkedIn](https://linkedin.com/in/nitin-kaira-5b7a46242)
+- 💻 [GitHub](https://github.com/NitinKaira1)
+
+---
+
+Built with equal parts curiosity, caffeine, and an unreasonable love for sci-fi UIs.
