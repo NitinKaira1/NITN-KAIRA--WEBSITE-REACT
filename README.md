@@ -2,7 +2,7 @@
 
 A personal AI-system-themed portfolio built as a fully interactive, draggable-window desktop environment — not just a page you scroll, but an OS you explore.
 
-🔗 **Live site:** [add your Netlify URL here]
+🔗 **Live site:** [(https://nitin-kaira.netlify.app/)]
 
 ---
 
